@@ -1,0 +1,6 @@
+{
+  "name": "Jewelry Showcase Website",
+  "description": "An elegant, premium, Indian luxury jewelry showcase website featuring exquisite categories, search, dynamic filtering, interactive product detail specifications, wishlist capability, and automated inquiry features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

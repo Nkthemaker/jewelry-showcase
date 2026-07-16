@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Georgia", "Playfair Display", serif;
+  --font-sans: "Helvetica Neue", Arial, "Inter", sans-serif;
+  
+  --color-burgundy-50: #fdfbf7;
+  --color-burgundy-100: #f5e9ea;
+  --color-burgundy-600: #8C1C2C;
+  --color-burgundy-800: #631D2F;
+  --color-burgundy-900: #5B0612;
+  --color-burgundy-950: #3d030a;
+  
+  --color-gold-50: #fdfbf7;
+  --color-gold-100: #f8f4eb;
+  --color-gold-200: #ebdcb9;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #C5A059;
+  --color-gold-700: #9E7A33;
+}
+
+/* Custom styles for luxury background scrollbars and smooth transitions */
+html {
+  scroll-behavior: smooth;
+  background-color: #FDFBF7;
+  color: #1A1A1A;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FDFBF7;
+}
+
+/* Custom tracking letter space utility */
+.letter-spacing-wide {
+  letter-spacing: 0.15em;
+}
+
+/* Custom subtle blur background classes */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.gold-shimmer {
+  background: linear-gradient(135deg, #ebdcb9 0%, #C5A059 50%, #9E7A33 100%);
+  background-size: 200% auto;
+  animation: shimmer 4s linear infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Hide default scrollbars for elegant sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
